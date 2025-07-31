@@ -1,2 +1,15 @@
+body {
+  background-color: #000000;
+  color: #ffffff;
+}
 
-/*# sourceMappingURL=index.css.map */
+main {
+  max-width: 1100px;
+  margin: auto;
+  padding: 20px;
+  display: flex;
+}
+
+header {
+  display: flex;
+}
