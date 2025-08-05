@@ -4,15 +4,31 @@
 body {
     background-color: fonts-colors.$bg-color;
     color: fonts-colors.$text-color;
+    font-size: 16px;
+}
+
+.container-div {
+    min-height: 90%;
+    width: 85%;
+    max-width: 1200px;
 }
 
 main {
-    max-width: 1100px;
-    margin: auto;
+    /*width: 70%;*/
+    /*min-height: 50vh;*/
+    
     padding: 20px;
     display: flex;
 }
 
-header {
-    display: flex;
+h1 {
+    font-family: fonts-colors.$headline-font;
 }
+
+p {
+    font-family: fonts-colors.$main-font;
+}
+
+
+/* media queries */
+

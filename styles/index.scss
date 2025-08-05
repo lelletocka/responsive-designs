@@ -1,3 +1,145 @@
 @use 'fonts-colors';
 @import 'main';
 @import 'header';
+
+.container-div {
+    height: 100vh;
+    max-height: 100%;
+    /*display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-content: flex-start;*/
+    margin: auto;
+    background-image: url(../images/Image3.png);
+    background-position: center bottom;
+    background-repeat: no-repeat;
+    background-size: 100% auto;
+}
+
+header {
+    margin: auto;
+}
+
+.text-nav {
+    display: none;
+}
+
+main {
+    max-width: 600px;
+    margin: auto;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    /*height: 35%;
+    justify-content: flex-end;*/
+}
+
+h1 {
+    font-size: 36px;
+}
+
+p {
+    font-size: 16px;
+}
+
+
+
+
+/* media queries */
+
+@media screen and (max-width: 1000px) {
+   
+    .container-div {
+        background-image: url(../images/image2.png);
+        background-size: 100% auto;
+        overflow: hidden;
+    }
+    .text-nav {
+        display: block;
+    }
+    .dropdown-nav {
+        display: none;
+    }
+    h1 {
+        font-size: 72;
+    }
+    p {
+        font-size: 22;
+    }
+}
+
+@media screen and (max-width: 500px) {
+    .text-nav {
+        display: none;
+    }
+    .dropdown-nav {
+        display: block;
+    }
+}
+
+
+@media screen and (max-width: 400px) {
+    
+    .container-div {
+        background-image: url(../images/Image3.png);
+    }
+    .text-nav {
+        display: none;
+    }
+    .dropdown-nav {
+        display: block;
+    }
+}
+
+@media screen and (min-width: 1001px) {
+    
+    .container-div {
+        background-image: url(../images/Slider.jpg);
+    }
+    .text-nav {
+        display: block;
+    }
+    .dropdown-nav {
+        display: none;
+    }
+    h1 {
+        font-size: 78px;
+    }
+    p {
+        font-size: 22;
+    }
+    main {
+        text-align: left;
+    }
+    
+}
+
+@media screen and (min-width: 1001px) and (orientation: landscape) {
+    /*body {
+        background-image: u/*rl(../images/Slider.jpg);
+        background-position: right;
+    }*/
+    .container-div {
+        height: 90vh;
+        max-height: 80%;
+        margin-top: 40px;
+        background-image: url(../images/Slider.jpg);
+        background-position: right center;
+        background-size: contain;
+        overflow: hidden;
+    }
+
+    header, main {
+        max-width: 40%;
+        margin-left: 0px;
+    }
+    .text-nav {
+        display: inline block;
+    }
+    .dropdown-nav {
+        display: none;
+    }
+
+    
+}
